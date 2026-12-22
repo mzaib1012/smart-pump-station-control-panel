@@ -1,0 +1,31 @@
+type,address,tag,device,wire,description
+DI,I0.0,xSafetyOk,-K10:33/34,301,"Safety relay K10 enabled (aux contact, closed = E-stop circuit healthy)"
+DI,I0.1,xAckPb,-S3,302,Alarm acknowledge pushbutton (door)
+DI,I0.2,xSelAuto,-S1:13/14,303,"Mode selector, position AUTO"
+DI,I0.3,xSelManual,-S1:23/24,304,"Mode selector, position MANUAL"
+DI,I0.4,xP1StartPb,-S4,305,Pump 1 manual start pushbutton (door)
+DI,I0.5,xP2StartPb,-S5,306,Pump 2 manual start pushbutton (door)
+DI,I0.6,xStopPbNc,-S6,307,"Stop pushbutton, normally closed (fail-safe, door)"
+DI,I0.7,xVfd1Ok,-U1:R1A/R1C,308,"Drive 1 relay output, closed = drive healthy"
+DI,I1.0,xVfd2Ok,-U2:R1A/R1C,309,"Drive 2 relay output, closed = drive healthy"
+DI,I1.1,xLvlLowLowOk,-B7,310,"Low-low level float switch, closed = water above dry-run level"
+DI,I1.2,xLvlHighHighOk,-B8,311,"High-high level float switch, closed = below overflow level"
+DI,I1.3,xDoorClosed,-B4,312,"Cabinet door position switch, closed = door closed"
+DI,I1.4,xSpdOk,-F0:AUX,313,"SPD status contact, closed = protection intact"
+DI,I1.5,xPsuDcOk,-G1:13/14,314,24 V supply DC-OK contact
+DI,I1.6,xUpsMainsOk,-G2:13/14,315,"DC-UPS contact, closed = mains present (open = on battery)"
+DI,I1.7,xCabTempOk,-B5,316,"Cabinet over-temperature thermostat, closed = temperature OK"
+DO,Q0.0,xPump1Run,-K1,401,Pump 1 RUN command to drive 1
+DO,Q0.1,xPump2Run,-K2,402,Pump 2 RUN command to drive 2
+DO,Q0.2,xVfdReset,-K3,403,Fault reset command to drives 1 and 2
+DO,Q0.3,xInletValve,-K4,404,Make-up (inlet) solenoid valve 24 V DC
+DO,Q0.4,xBeaconGrn,-K5,405,Signal tower green: station running
+DO,Q0.5,xBeaconRed,-K6,406,Signal tower red: alarm active
+DO,Q0.6,xHorn,-K7,407,Audible alarm (horn)
+DO,Q0.7,xSpare,-K8,408,"Spare output, wired to terminals for future use"
+AI,AI0,rTankLevel,-B1,601,Suction tank level (submersible transmitter); 4-20 mA = 0-5.0 m
+AI,AI1,rDischPressure,-B2,602,Discharge pressure transmitter; 4-20 mA = 0-10 bar
+AI,AI2,rSuctPressure,-B3,603,Suction pressure transmitter; 4-20 mA = 0-6 bar
+AI,AI3,rFlow,-B9,604,Discharge flow meter (electromagnetic); 4-20 mA = 0-50 m3/h
+AO,AO0,rP1SpeedRef,-U1:AI1,701,Pump 1 speed reference; 0-10 V = 0-100 % of max. speed
+AO,AO1,rP2SpeedRef,-U2:AI1,711,Pump 2 speed reference; 0-10 V = 0-100 % of max. speed

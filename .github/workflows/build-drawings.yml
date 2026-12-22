@@ -1,0 +1,28 @@
+name: Build drawings
+
+on:
+  push:
+    paths: ["tools/**", "data/**", ".github/workflows/**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - run: python tools/build_drawings.py
+      - name: Check outputs exist
+        run: |
+          test -s drawings/dxf/SPS-01_electrical_schematic.dxf
+          test -s drawings/pdf/SPS-01_electrical_schematic.pdf
+          test -s data/io_list.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sps-01-drawings
+          path: |
+            drawings/
+            data/

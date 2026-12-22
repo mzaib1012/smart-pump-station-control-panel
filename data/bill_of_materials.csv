@@ -1,0 +1,41 @@
+item,reference,qty,description,standard_remark
+1,-Q0,1,"Switch-disconnector 3P+N, 40 A, door-coupled lockable handle",IEC 60947-3
+2,-PM1,1,"Energy meter 3P+N, direct connection 65 A, Modbus RTU (RS-485)","IEC 62053-21, class 1"
+3,-Q6,1,"MCB 4P C20 A, 10 kA (back-up of SPD)",IEC 60898-1 / 60947-2
+4,-F0,1,"Surge protective device type 2, 3P+N (TN-S), remote signal contact",IEC 61643-11
+5,"-Q1, -Q2",2,"MCB 3P C16 A, 10 kA (drive feeders)",IEC 60947-2
+6,-Q3,1,"MCB 1P+N C6 A, 10 kA (24 V PSU feeder)",IEC 60898-1
+7,-Q4,1,"RCBO 1P+N B10 A, 30 mA, 10 kA (service socket)",IEC 61009-1
+8,-Q5,1,MCB 1P+N C2 A (cabinet fan),IEC 60898-1
+9,"-U1, -U2",2,"Variable frequency drive 5.5 kW, 400 V 3~, EMC filter, STO, RS-485 Modbus RTU, PTC input, relay output",IEC 61800-5-1/-2
+10,-G1,1,"Power supply 230 V AC / 24 V DC, 10 A, DC-OK relay contact",IEC 61558-2-16
+11,-G2,1,"DC-UPS module 24 V / 10 A, battery management, alarm relay contact",
+12,-BAT1,1,"Battery 24 V / 7 Ah (2 x 12 V VRLA), fused",
+13,"-F1, -F2, -F4",3,"Electronic DC circuit protector 24 V, 2 A (or DC-rated MCB)",verify trip vs PSU current
+14,"-F3, -F5",2,"Electronic DC circuit protector 24 V, 4 A (or DC-rated MCB)",verify trip vs PSU current
+15,-A1,1,"PLC CPU 24 V DC, 16 DI / 8 DO (sourcing), 2 x Ethernet, 1 x RS-485, IEC 61131-3",vendor-neutral spec
+16,-A2,1,"Analog I/O module, 4 AI (0/4-20 mA), 2 AO (0-10 V)",
+17,-A3,1,"HMI panel 7 in touch, 24 V DC, Ethernet",
+18,-A4,1,"Industrial IoT gateway/router: LTE, firewall, VPN, MQTT/OPC UA, 24 V DC",IEC 62443 zone boundary
+19,-N1,1,"Industrial Ethernet switch, 5 ports, 24 V DC",
+20,-K10,1,"Safety relay 24 V DC, dual channel, 2 safe NO + 1 aux NO, manual monitored reset",ISO 13849-1 Cat.3 / PL d
+21,-K1..-K8,8,"Interposing relay 24 V DC coil, 1 NO (K3: 2 NO), with socket",
+22,-V1..-V8,8,Flyback diode 1N4007 (or socket with integrated diode),
+23,-S0,1,"Emergency stop pushbutton, 2 NC, 40 mm mushroom, twist release",IEC 60947-5-5
+24,-S1,1,"Selector switch 3-position (MANUAL-0-AUTO), 2 NO",
+25,-S2..-S5,4,"Pushbutton 22 mm, 1 NO (S2 blue reset, S3 white ack, S4/S5 black)",IEC 60204-1 cl. 10.2
+26,-S6,1,"Pushbutton 22 mm, 1 NC, red (stop)",IEC 60204-1 cl. 10.2
+27,-H1..-H3,1,"Signal tower 2-tier LED (green/red) with buzzer, 24 V DC",
+28,-Y1,1,Solenoid valve 24 V DC (make-up water),field
+29,-B1,1,"Submersible level transmitter 0-5 m, 4-20 mA, 2-wire",field
+30,"-B2, -B3",2,"Pressure transmitters 0-10 bar and 0-6 bar, 4-20 mA, 2-wire",field
+31,-B9,1,"Electromagnetic flow meter, 4-20 mA output",field
+32,"-B7, -B8",2,"Float switches, NC (low-low, high-high level)",field
+33,-B4,1,Door position switch (cabinet door),
+34,"-B5, -B6",2,Thermostat NC (over-temp alarm) and NO (fan control),
+35,-E1,1,"Fan and filter unit 230 V, >= 230 m3/h, with exhaust filter",see design basis
+36,-XS1,1,"Service socket 230 V, DIN-rail mount (via RCBO -Q4)",
+37,"-XS2, -ANT1",2,RJ45 feed-through (service port) and bulkhead LTE antenna,
+38,-X0..-X6,1,"Terminal blocks: 16 mm2 (X0), 2.5 mm2 spring-clamp (X1-X6), PE terminals",set
+39,-A0,1,"Wall-mount steel enclosure 1000 x 800 x 300 mm, IP54, mounting plate",
+40,-,1,"Wire duct, DIN rails, ferrules, glands (EMC for motor cables), labels",set

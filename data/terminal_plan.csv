@@ -1,0 +1,62 @@
+strip,terminal,wire,internal,external
+X0,1,L1,-Q0 / PE bar,Mains supply L1
+X0,2,L2,-Q0 / PE bar,Mains supply L2
+X0,3,L3,-Q0 / PE bar,Mains supply L3
+X0,4,N,-Q0 / PE bar,Mains supply N
+X0,5,PE,-Q0 / PE bar,Mains supply PE
+X1,1,211,Rail 211 (+24 V),Supply to -S3
+X1,2,302,-A1 I0.1,Signal from -S3
+X1,3,211,Rail 211 (+24 V),Supply to -S1:13/14
+X1,4,303,-A1 I0.2,Signal from -S1:13/14
+X1,5,211,Rail 211 (+24 V),Supply to -S1:23/24
+X1,6,304,-A1 I0.3,Signal from -S1:23/24
+X1,7,211,Rail 211 (+24 V),Supply to -S4
+X1,8,305,-A1 I0.4,Signal from -S4
+X1,9,211,Rail 211 (+24 V),Supply to -S5
+X1,10,306,-A1 I0.5,Signal from -S5
+X1,11,211,Rail 211 (+24 V),Supply to -S6
+X1,12,307,-A1 I0.6,Signal from -S6
+X1,13,211,Rail 211 (+24 V),Supply to -B7
+X1,14,310,-A1 I1.1,Signal from -B7
+X1,15,211,Rail 211 (+24 V),Supply to -B8
+X1,16,311,-A1 I1.2,Signal from -B8
+X2,1,504,-K4:13/14,Output to -Y1
+X2,2,505,-K5:13/14,Output to -H1
+X2,3,506,-K6:13/14,Output to -H2
+X2,4,507,-K7:13/14,Output to -H3
+X2,5,508,-K8:13/14,Output to spare
+X2,6,200,0 V rail,0 V return of -Y1
+X2,7,200,0 V rail,0 V return of -H1
+X2,8,200,0 V rail,0 V return of -H2
+X2,9,200,0 V rail,0 V return of -H3
+X2,10,200,0 V rail,0 V return of spare
+X3,1,611,Rail 212 (+24 V),Loop supply to -B1
+X3,2,601,-A2 AI0+,Signal from -B1
+X3,3,PE,PE bar,Cable shield -B1
+X3,4,612,Rail 212 (+24 V),Loop supply to -B2
+X3,5,602,-A2 AI1+,Signal from -B2
+X3,6,PE,PE bar,Cable shield -B2
+X3,7,613,Rail 212 (+24 V),Loop supply to -B3
+X3,8,603,-A2 AI2+,Signal from -B3
+X3,9,PE,PE bar,Cable shield -B3
+X3,10,614,Rail 212 (+24 V),Loop supply to -B9
+X3,11,604,-A2 AI3+,Signal from -B9
+X3,12,PE,PE bar,Cable shield -B9
+X4,1,115,-U1:U,Motor -M1 U1
+X4,2,116,-U1:V,Motor -M1 V1
+X4,3,117,-U1:W,Motor -M1 W1
+X4,4,PE,PE bar,Motor -M1 PE
+X4,5,921,-U1:PTC1,PTC thermistor -M1
+X4,6,922,-U1:PTC2,PTC thermistor -M1
+X4,7,125,-U2:U,Motor -M2 U1
+X4,8,126,-U2:V,Motor -M2 V1
+X4,9,127,-U2:W,Motor -M2 W1
+X4,10,PE,PE bar,Motor -M2 PE
+X4,11,923,-U2:PTC1,PTC thermistor -M2
+X4,12,924,-U2:PTC2,PTC thermistor -M2
+X6,1,801,-K10:S11,-S0.1 E-stop ch.1 in
+X6,2,802,-K10:S12,-S0.1 E-stop ch.1 out
+X6,3,803,-K10:S21,-S0.2 E-stop ch.2 in
+X6,4,804,-K10:S22,-S0.2 E-stop ch.2 out
+X6,5,805,-K10:S33,-S2 Reset PB
+X6,6,806,-K10:S34,-S2 Reset PB

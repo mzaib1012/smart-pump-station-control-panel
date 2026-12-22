@@ -1,0 +1,9 @@
+device,interface,address,remarks
+-A1 PLC,Ethernet ETH1,192.168.10.10/24,"Modbus RTU master, OPC UA server"
+-A3 HMI,Ethernet,192.168.10.20/24,Operator interface
+-A4 Gateway,Ethernet LAN,192.168.10.1/24,"Default gateway, MQTT TLS (outbound only)"
+-N1 Switch,-,unmanaged,"5-port, no IP"
+-XS2 Service,Ethernet,192.168.10.99/24,Reserved for engineering laptop
+-U1 Drive 1,RS-485,Modbus ID 1,"19200 baud, 8E1"
+-U2 Drive 2,RS-485,Modbus ID 2,"19200 baud, 8E1"
+-PM1 Meter,RS-485,Modbus ID 3,"19200 baud, 8E1"

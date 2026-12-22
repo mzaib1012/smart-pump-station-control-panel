@@ -1,0 +1,11 @@
+load,branch,current_A
+PLC CPU -A1 + analog module -A2,F1,0.6
+Digital input field devices (16 x ~10 mA),F1,0.16
+Analog transmitter loops (4 x 20 mA),F2,0.08
+Interposing relay coils -K1..-K8,F3,0.2
+Inlet solenoid valve -Y1 (12 W),F3,0.5
+Signal tower and horn -H1..-H3,F3,0.35
+Safety relay -K10,F4,0.15
+HMI -A3,F5,0.6
+Ethernet switch -N1,F5,0.25
+IIoT gateway -A4,F5,0.5
