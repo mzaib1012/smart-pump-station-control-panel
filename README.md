@@ -202,8 +202,7 @@ your licensed copies of the standards. The design is not a certified product.
 
 ## Author
 
-**Muhammad Zaib** - Electrical and Electronics Engineer, Istanbul.
-Open to PLC / automation / panel-design projects. Add your GitHub, LinkedIn or e-mail link here.
+**Muhammad Zaib** - Electrical and Electronics Engineer.
 
 ## License
 
